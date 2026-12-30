@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Suno Songs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eef1f5; --panel:#ffffff; --ink:#141a24; --muted:#5b6675;
+    --line:#d8dee7; --accent:#d9481f; --accent-ink:#b93a17; --chip:#e3e9f1;
+    --shadow:0 10px 30px rgba(20,26,36,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1219; --panel:#171e29; --ink:#eef2f7; --muted:#9aa7b8;
+      --line:#2a3444; --accent:#ff7a4d; --accent-ink:#ffa07e; --chip:#222c3b;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--accent-ink)}
+  .wrap{max-width:1120px;margin:0 auto;padding:28px 18px 40px}
+  header{padding:18px 2px 26px;border-bottom:3px solid var(--ink);margin-bottom:26px}
+  .kicker{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+  h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;
+     font-size:clamp(2.4rem,7vw,4.4rem);line-height:.98;letter-spacing:-.02em;margin:0 0 14px}
+  .lede{font-size:1.06rem;line-height:1.55;color:var(--muted);max-width:38rem;margin:0}
+  .lede strong{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:1fr;gap:20px}
+  @media (min-width:860px){ .grid{grid-template-columns:1fr 1fr} }
+  .track{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;
+    padding:18px 18px 14px;box-shadow:var(--shadow);min-width:0;
+  }
+  .track-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+  .num{
+    flex:0 0 auto;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+    font-size:.95rem;color:var(--accent-ink);background:var(--chip);
+    border-radius:999px;padding:4px 10px;line-height:1.2;
+  }
+  h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;
+     font-size:1.32rem;line-height:1.15;letter-spacing:-.01em;margin:0;overflow-wrap:anywhere}
+  .player{border-radius:12px;overflow:hidden;background:var(--chip)}
+  .player iframe{display:block;width:100%;height:240px;border:0}
+  .fallback{margin:10px 2px 2px;font-size:.92rem}
+  .fallback a{display:inline-flex;align-items:center;min-height:36px;font-weight:600;text-decoration:none}
+  .fallback a:hover,.fallback a:focus-visible{text-decoration:underline}
+  footer{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:.95rem;line-height:1.6;text-align:center}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-top:8px}
+  .foot-links a{display:inline-flex;align-items:center;min-height:36px;font-weight:600;text-decoration:none}
+  .foot-links a:hover,.foot-links a:focus-visible{text-decoration:underline}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="kicker">Now playing</p>
+    <h1>Ten songs,<br>ready to play.</h1>
+    <p class="lede">A hand-picked set of <strong>10 published tracks</strong> — press play on any player below and listen right here, no account needed.</p>
+  </header>
+
+  <section class="grid" aria-label="Songs">
+
+    <article class="track">
+      <div class="track-head"><span class="num">01</span><h2>Blue Dream Beyond</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/3fb902b8-2ed1-4970-a6e1-2871bd23083b" title="Blue Dream Beyond — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/3fb902b8-2ed1-4970-a6e1-2871bd23083b" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">02</span><h2>Final hour</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/5d3f5a2b-28cd-424b-9833-876036c2c609" title="Final hour — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/5d3f5a2b-28cd-424b-9833-876036c2c609" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">03</span><h2>Darkness</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/2423f01b-12e9-4286-93d4-a38be2ff8d75" title="Darkness — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/2423f01b-12e9-4286-93d4-a38be2ff8d75" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">04</span><h2>The Silver Handshake</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/2b3f0fac-68a8-48dd-87ee-b2967fe6ab7a" title="The Silver Handshake — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/2b3f0fac-68a8-48dd-87ee-b2967fe6ab7a" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">05</span><h2>Kettle On, Bills Late</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/3f595a73-1622-4965-a323-81da669b580e" title="Kettle On, Bills Late — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/3f595a73-1622-4965-a323-81da669b580e" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">06</span><h2>THE LAST MARKET BEFORE HALLOWEEN</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/d1d6d3d5-1c6c-4c8f-b1cf-4022fa218282" title="THE LAST MARKET BEFORE HALLOWEEN — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/d1d6d3d5-1c6c-4c8f-b1cf-4022fa218282" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">07</span><h2>The October Wire</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/95be1dcd-b5e2-4641-afdb-5afc95ba2580" title="The October Wire — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/95be1dcd-b5e2-4641-afdb-5afc95ba2580" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">08</span><h2>It's a river song.</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/7902ff52-b167-49d0-a112-f2c536aed026" title="It's a river song. — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/7902ff52-b167-49d0-a112-f2c536aed026" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">09</span><h2>Chains in the Wind</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/3e6b5227-c353-48ce-ab23-2c7935bc3a30" title="Chains in the Wind — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/3e6b5227-c353-48ce-ab23-2c7935bc3a30" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+    <article class="track">
+      <div class="track-head"><span class="num">10</span><h2>Rockwood Chains</h2></div>
+      <div class="player"><iframe src="https://suno.com/embed/c861d84e-3369-4324-a2a9-e943739e9e4a" title="Rockwood Chains — Suno player" height="240" width="100%" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe></div>
+      <p class="fallback"><a href="https://suno.com/song/c861d84e-3369-4324-a2a9-e943739e9e4a" target="_blank" rel="noopener">Listen on Suno ↗</a></p>
+    </article>
+
+  </section>
+
+  <footer>
+    <div>Made by Chadwick Warner · Acerbinky Laserwerks · Portland, Oregon</div>
+    <nav class="foot-links" aria-label="Acerbinky links">
+      <a href="https://www.facebook.com/AcerbinkyLife" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.etsy.com/shop/Acerbinky" target="_blank" rel="noopener">Etsy</a>
+      <a href="https://www.paypal.com/donate/?hosted_button_id=ZFLH64VHD6S46" target="_blank" rel="noopener">Donate via PayPal</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>
